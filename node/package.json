@@ -1,0 +1,13 @@
+{
+  "name": "predicted-crypto-race-01",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup-agent": "node setup-agent.mjs",
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs",
+    "check": "node check.mjs",
+    "backtest": "node ../tools/backtest.mjs"
+  }
+}

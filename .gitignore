@@ -1,0 +1,6 @@
+bot-state.json
+bot-state-dry.json
+*.log
+.env
+agent.json
+*-creds.json
